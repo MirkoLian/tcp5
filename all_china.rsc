@@ -1,4 +1,4 @@
-#ChinaTelecom   2026-12-08-05
+#ChinaTelecom   2026-12-10-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -472,7 +472,6 @@ add address=87.254.207.0/24 comment="" disabled=no list=List_ChinaTelecom
 add address=93.183.14.0/24 comment="" disabled=no list=List_ChinaTelecom
 add address=93.183.18.0/24 comment="" disabled=no list=List_ChinaTelecom
 add address=94.191.0.0/17 comment="" disabled=no list=List_ChinaTelecom
-add address=95.82.8.0/23 comment="" disabled=no list=List_ChinaTelecom
 add address=101.1.0.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=101.2.172.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=101.33.128.0/17 comment="" disabled=no list=List_ChinaTelecom
@@ -2610,6 +2609,7 @@ add address=220.154.0.0/20 comment="" disabled=no list=List_ChinaTelecom
 add address=220.154.16.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=220.154.64.0/20 comment="" disabled=no list=List_ChinaTelecom
 add address=220.154.80.0/22 comment="" disabled=no list=List_ChinaTelecom
+add address=220.154.84.0/23 comment="" disabled=no list=List_ChinaTelecom
 add address=220.154.116.0/23 comment="" disabled=no list=List_ChinaTelecom
 add address=220.154.128.0/20 comment="" disabled=no list=List_ChinaTelecom
 add address=220.154.147.0/24 comment="" disabled=no list=List_ChinaTelecom
